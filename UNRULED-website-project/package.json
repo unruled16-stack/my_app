@@ -1,0 +1,32 @@
+{
+  "name": "unruled-fashion-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An editorial streetwear storefront concept for UNRULED.",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "test": "node --test",
+    "seed": "node seed.js",
+    "admin:bootstrap": "node admin-bootstrap.js"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.5",
+    "@fastify/cors": "^11.4.3",
+    "@fastify/helmet": "^13.2.1",
+    "@fastify/rate-limit": "^11.3.0",
+    "argon2": "^0.45.3",
+    "dotenv": "^18.0.10",
+    "fastify": "^5.12.9",
+    "ioredis": "^6.1.1",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "allowScripts": {
+    "argon2@0.45.3": true
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
